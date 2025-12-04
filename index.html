@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularis</title>
+    <link rel="stylesheet" href="stils.css">
+</head>
+<body id="pagina-formulari">
+    <header class="navbar">
+        <div class="brand">DAM1M04 - Exercici006</div>
+        <nav class="nav-links">
+            <a href="index.html">Formulari</a>
+            <a href="interaccio.html">Interactivitat</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Formularis Personalitzat amb CSS</h1>
+        <form class="form" action="#" novalidate>
+            <label for="nom">Nom complet *</label>
+            <input id="nom" name="nom" type="text" required pattern="^[A-Za-zÀ-ÖØ-öø-ÿ\u00C0-\u017F ]{3,50}$" title="Nom i cognoms: només lletres i espais, 3-50 caràcters."> 
+
+            <label for="email">Correu electrònic *</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="tel">Telèfon</label>
+            <input id="tel" name="tel" type="tel" pattern="^\+?\d{7,15}$" title="Pot començar amb + seguit de 7-15 dígits">
+
+            <label for="edat">Edat</label>
+            <input id="edat" name="edat" type="number" min="13" max="120" step="1">
+
+            <label for="nasc">Data naixement</label>
+            <input type="date" name="nasc" id="nasc">
+
+            <label for="hora">Franja horària</label>
+            <input type="time" name="hora" id="hora">
+
+            <label for="color">Color preferit</label>
+            <input type="color" name="color" id="color">
+
+            <label for="horari">Disponibilitat (1=poquet - 10=molt)</label>
+            <input type="range" name="horari" id="horari" min="1" max="10" value="5">
+
+
+            <fieldset>
+                <legend>Aficions</legend>
+
+                <input type="checkbox" name="aficions" id="af1" value="cantar">
+                <label for="af1" class="checkbox-custom">Cantar</label>
+
+                <input type="checkbox" name="aficions" id="af2" value="dibuix">
+                <label for="af2" class="checkbox-custom">Dibuixar</label>
+
+                <input type="checkbox" name="aficions" id="af3" value="programar">
+                <label for="af3" class="checkbox-custom">Programar</label>
+
+                <input type="checkbox" name="aficions" id="af4" value="esports">
+                <label for="af4" class="checkbox-custom">Esports</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Nivell d´estudis</legend>
+
+                <input type="radio" name="estudis" id="estudis1" value="primari">
+                <label for="estudis1" class="radio-custom">Primari</label>
+
+                <input type="radio" name="estudis" id="estudis2" value="secundari">
+                <label for="estudis2" class="radio-custom">Secundari</label>    
+
+                <input type="radio" name="estudis" id="estudis3" value="batxiller">
+                <label for="estudis3" class="radio-custom">Batxiller</label>
+
+                <input type="radio" name="estudis" id="estudis4" value="universitat">
+                <label for="estudis4" class="radio-custom">Universitat</label>
+            </fieldset>
+
+            <label for="pais">País</label>
+            <select name="pais" id="pais">
+                <option value="">--- Selecciona un país ---</option>
+                <option value="es">Espanya</option>
+                <option value="fr">França</option>
+                <option value="pt">Portugal</option>
+                <option value="other">Altres</option>
+                <option value="hon">Hondures</option>
+                <option value="ecu">Equador</option>
+            </select>
+
+            <label for="coment">Comentaris</label>
+            <textarea name="coment" id="coment" rows="5" minlength="10" placeholder="Escriu almenys 10 caràcters"></textarea>
+
+
+            <div class="controls">
+                <button type="submit" class="btn primary">Enviar</button>
+                <button type="reset" class="btn">Esborrar</button>
+            </div>
+        </form>
+    </main>
+
+    
+</body>
+</html>
