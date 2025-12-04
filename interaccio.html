@@ -3,9 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Interactivitat CSS</title>
+    <link rel="stylesheet" href="stils.css">
 </head>
-<body>
+<body id="pagina-interaccio">
+    <header class="navbar">
+        <div class="brand">Interactivitat</div>
+
+
+        <input type="checkbox" id="nav-toggle" class="sr-only">
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden>
+            <span class="hamburger"></span>
+        </label>
+
+        <nav class="nav-links sticky">
+            <a href="index.html">Formulari</a>
+            <a href="interaccio.html">Interactivitat</a>
+            <a href="#demo">Demo</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Interactivitat amb CSS</h1>
+
+        <section class="tabs">
+            <input type="radio" name="tab" id="tab1" checked hidden>
+            <input type="radio" name="tab" id="tab2" hidden>
+            <input type="radio" name="tab" id="tab3" hidden>
+
+            <div class="tab-buttons">
+                <label for="tab1" class="tab-btn">Introducció</label>
+                <label for="tab2" class="tab-btn">Galeria</label>
+                <label for="tab3" class="tab-btn">Opcions</label>
+            </div>
+
+            <div class="tab-contents">
+                <article class="content-1">
+                    <h2>Introducció</h2>
+                    <p>Aquesta pestanya es mostra quan <code>#tab1</code> està seleccionada.</p>
+                </article>
+
+                <article class="content-2">
+                    <h2>Galeria - Carousel simple</h2>
+
+                    <div class="carousel">
+                        <input type="radio" name="slide" id="s1" checked hidden>
+                        <input type="radio" name="slide" id="s2" hidden>
+                        <input type="radio" name="slide" id="s3" hidden>
+                    </div>
+
+                    <div class="slides">
+                        <div class="slide s1">Slide 1</div>
+                        <div class="slide s2">Slide 2</div>
+                        <div class="slide s3">Slide 3</div>
+                    </div>
+
+                    <div class="dots">
+                        <label for="s1" class="dot">1</label>
+                        <label for="s2" class="dot">2</label>
+                        <label for="s3" class="dot">3</label>
+                    </div>
+                </article>
+
+                <article class="content-3">
+                    <h2>Opcions - Flip Card</h2>
+                    <p>Pots fer clic a la tarjeta per girar-la (checkbox).</p>
+                    
+                    <input type="checkbox" id="flip" hidden>
+                    <label for="flip" class="card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <h3>Front</h3>
+                                <p>Fes clic per girar</p>
+                            </div>
+                            <div class="card-back">
+                                <h3>Back</h3>
+                                <p>Informació addicional</p>
+                            </div>
+                        </div>
+                    </label>
+                </article>
+            </div>
+        </section>
+
+        <section id="demo" class="demo">
+            <h2>Demo de :has()</h2>
+            <p>Observeu com es mostra contingut depenent de l´estat dels inputs (s´utilitza  <code>:has</code>).</p>
+        </section>
+    </main>    
+
+    <footer class="footer">
+        <small>Interactivitat amb CSS</small>
+    </footer>
     
 </body>
 </html>
